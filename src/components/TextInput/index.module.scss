@@ -1,0 +1,53 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+  width: 100%;
+
+  .inputContainer {
+    position: relative;
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    transition:
+      border-color 0.2s,
+      box-shadow 0.2s;
+
+    &:focus-within {
+      border-color: #000;
+      box-shadow: 0 0 0 1px #000;
+    }
+
+    &.error {
+      border-color: #d32f2f;
+      &:focus-within {
+        box-shadow: 0 0 0 1px #d32f2f;
+      }
+    }
+  }
+
+  input {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 1rem;
+  }
+
+  .adornment {
+    padding: 0 12px;
+    display: flex;
+    align-items: center;
+    color: #666;
+    cursor: pointer;
+  }
+
+  .errorText {
+    color: #d32f2f;
+    font-size: 0.75rem;
+    margin-top: 4px;
+    margin-left: 4px;
+  }
+}
